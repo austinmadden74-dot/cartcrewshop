@@ -45,7 +45,7 @@
         <a class="btn" href="#audit">Get my free audit</a>
         <a class="text-link" href="#how">See how it works</a>
       </div>
-      <p class="helper">One page. By email. No calls.</p>
+      <p class="helper">One page. By email. No call needed.</p>
     </div>
     <div class="phone-wrap">
       <div class="phone" aria-hidden="true">
@@ -270,7 +270,7 @@
     <div class="faq-grid">
       <details open>
         <summary>Do I need to get on calls?</summary>
-        <p>No. Everything runs by email and shared documents.</p>
+        <p>No call needed. We work by email and shared documents. Calls are optional if you'd prefer to talk.</p>
       </details>
       <details>
         <summary>Who makes the videos?</summary>
@@ -302,7 +302,7 @@
       <p class="eyebrow">Free one-page audit</p>
       <h2>Get my free audit</h2>
       <p class="sub">Two short steps. We email a one-page audit with what we'd fix first.</p>
-      <p class="helper dark">One page. By email. No calls.</p>
+      <p class="helper dark">One page. By email. No call needed.</p>
       <p>Prefer to write us directly? <a href="mailto:team@cartcrewshop.com">team@cartcrewshop.com</a></p>
     </div>
     <div class="audit-panel">
@@ -328,6 +328,7 @@
           <label for="msg">Anything we should know? <span>Optional</span></label>
           <textarea id="msg" name="msg" rows="3" placeholder="Optional note"></textarea>
           <p class="field-error" id="details-error" hidden>Add your brand name and a work email.</p>
+          <p class="field-error" id="submit-error" role="alert" hidden>We couldn't send your request, so nothing was submitted. Please try again in a moment, or <a id="submit-fallback" href="mailto:team@cartcrewshop.com">email us at team@cartcrewshop.com</a>.</p>
           <div class="form-actions">
             <button class="btn ghost-dark" type="button" id="back-btn">Back</button>
             <button class="btn" type="submit">Request my free audit</button>
@@ -335,11 +336,11 @@
         </div>
       </form>
       <div id="audit-success" hidden>
-        <p class="success-kicker">Request ready</p>
+        <p class="success-kicker">Request sent</p>
         <h3 id="success-title">Got it — we'll email your one-page audit to <span id="success-email"></span></h3>
-        <p>Send the request so it reaches CartCrew Team at team@cartcrewshop.com.</p>
+        <p>Your request reached CartCrew Team at team@cartcrewshop.com. No need to do anything else.</p>
         <div class="form-actions">
-          <a class="btn" id="send-email" href="mailto:team@cartcrewshop.com">Send via email</a>
+          <a id="send-email" href="mailto:team@cartcrewshop.com" hidden>Email us</a>
           <button class="btn ghost-dark" type="button" id="copy-summary">Copy summary</button>
         </div>
         <label for="summary">Copyable summary</label>
@@ -353,7 +354,7 @@
 
 <footer>
   <div class="wrap">
-    <p>CartCrew Team · <a href="mailto:team@cartcrewshop.com">team@cartcrewshop.com</a> · <a href="https://cartcrewshop.com">cartcrewshop.com</a></p>
+    <p>CartCrew Team · <a href="mailto:team@cartcrewshop.com">team@cartcrewshop.com</a> · <a href="https://cartcrewshop.com">cartcrewshop.com</a> · <a class="privacy-link" href="/privacy" style="color:var(--muted);text-decoration:underline;text-underline-offset:3px;">Privacy Policy</a></p>
   </div>
 </footer>
 
